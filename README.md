@@ -14,8 +14,6 @@ DISCRIPTION OF TASK HOW YOU PERFORMED AND WHAT YOUU HAVE DONE AND PASTE CODES OF
 
 OUTPUT...
 
-## Task 4: Security Testing Automation
-
 Tool Used: OWASP ZAP  
 Target URL: https://demo.testfire.net  
 
